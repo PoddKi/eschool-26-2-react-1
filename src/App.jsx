@@ -3,6 +3,7 @@ import { Container } from './components/Container';
 import { BookOrder } from './components/BookOrder';
 import { CardsControlled } from './components/CardsControlled';
 import { CardsUncontrolled } from './components/CardsUncontrolled';
+import { Timer } from './components/Timer';
 import './App.css';
 
 export default function App() {
@@ -14,6 +15,7 @@ export default function App() {
         <BookOrder />
         <CardsControlled />
         <CardsUncontrolled />
+        <Timer />
       </main>
     </div>
   );
